@@ -1,0 +1,12 @@
+=== RAPPORT SYSTÈME LINUX - ven. 05 juin 2026 06:07:03 GMT ===
+Machine: princills-LIFEBOOK-A555 (Ubuntu 24.04.1 LTS)
+Architecture: x86_64
+Uptime: up 1 hour, 42 minutes
+Charge système: 125 100 132
+----------------------------------------
+CPU Usage: 97 %
+RAM: Total=3837MB, Utilisé=1973MB, Libre=1864MB
+Disque: Total=45G, Libre=444M, Utilisation=99%
+Réseau (IP): 172.20.10.4
+Processus en cours: 250
+Paquets installés: 2945

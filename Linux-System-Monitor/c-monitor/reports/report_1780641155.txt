@@ -1,0 +1,10 @@
+========================================
+       RAPPORT AUTOMATIQUE SYSTÈME (C)   
+========================================
+Hôte            : princills-LIFEBOOK-A555
+OS Kernel       : Linux
+CPU Live Usage  : 5.13%
+RAM Usage       : 93.27% (258 MB dispo / 3837 MB total)
+Disque (/)      : 0.43 GB libres sur 44.09 GB
+Processus       : 245
+Adresse IP      : 172.20.10.4
